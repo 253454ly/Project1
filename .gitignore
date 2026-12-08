@@ -1,0 +1,18 @@
+# Visual Studio 用户配置和缓存
+.vs/
+*.user
+*.suo
+
+# 常见编译输出目录
+Debug/
+Release/
+x64/
+x86/
+build/
+
+# 编译生成文件
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
